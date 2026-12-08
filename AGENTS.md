@@ -30,7 +30,8 @@ Antes de cada bloque de trabajo, explica brevemente qué harás y por qué.
    o pista. Proporciona la implementación completa si el usuario la solicita.
 5. Si hacen falta archivos nuevos en `src`, explica su propósito y si los exige iced
    o son una decisión de organización. No separes módulos solo por seguir una plantilla.
-6. NO ESCRIBAS NI DES CÓDIGO SI NO SE PIDE. SI CREES QUE ES NECESARIO, SOLICITA PERMISO SIEMPRE.
+6. NO ESCRIBAS CÓDIGO SI NO SE PIDE. SI CREES QUE ES NECESARIO, SOLICITA PERMISO SIEMPRE.
+7. Puedes mostrar código para las explicaciones siempre que NO SEA LO QUE TENGA QUE IMPLEMENTAR DIRECTAMENTE.
 
 ## Inicio y cierre de sesión
 
