@@ -1,7 +1,10 @@
 use iced::widget::{Column, Row, checkbox, container, row, text};
 use iced::{Element, Length};
+use serde::{Deserialize, Serialize};
 
+#[derive(Serialize, Deserialize)]
 struct Book {
+    id: u64,
     title: String,
     author: String,
     is_read: bool,
@@ -16,6 +19,7 @@ impl Default for PluteoApp {
     fn default() -> Self {
         let mut books = vec![];
         let book1 = Book {
+            id: 1,
             title: String::from("Código"),
             author: String::from("Charles Petzold"),
             is_read: false,
@@ -24,6 +28,7 @@ impl Default for PluteoApp {
         books.push(book1);
 
         let book2 = Book {
+            id: 2,
             title: String::from("El Niño con el Pijama de Rayas"),
             author: String::from("John Boyne"),
             is_read: true,
